@@ -1,0 +1,1382 @@
+[
+  [
+    {
+      "floor": "Grass",
+      "object": null,
+      "rot": 0,
+      "flip": false
+    },
+    {
+      "floor": "Grass",
+      "object": "Rock",
+      "rot": 0,
+      "flip": false
+    },
+    {
+      "floor": "Grass",
+      "object": null,
+      "rot": 0,
+      "flip": false
+    },
+    {
+      "floor": "Grass",
+      "object": null,
+      "rot": 0,
+      "flip": false
+    },
+    {
+      "floor": "Grass",
+      "object": null,
+      "rot": 0,
+      "flip": false
+    },
+    {
+      "floor": "Grass",
+      "object": null,
+      "rot": 0,
+      "flip": false
+    },
+    {
+      "floor": "Dirt",
+      "object": null,
+      "rot": 0,
+      "flip": false
+    },
+    {
+      "floor": "Dirt",
+      "object": null,
+      "rot": 0,
+      "flip": false
+    },
+    {
+      "floor": "Dirt",
+      "object": null,
+      "rot": 0,
+      "flip": false
+    },
+    {
+      "floor": "Dirt",
+      "object": null,
+      "rot": 0,
+      "flip": false
+    },
+    {
+      "floor": "Dirt",
+      "object": null,
+      "rot": 0,
+      "flip": false
+    },
+    {
+      "floor": "Grass",
+      "object": null,
+      "rot": 0,
+      "flip": false
+    },
+    {
+      "floor": "Grass",
+      "object": null,
+      "rot": 0,
+      "flip": false
+    },
+    {
+      "floor": "Grass",
+      "object": null,
+      "rot": 0,
+      "flip": false
+    },
+    {
+      "floor": "Grass",
+      "object": null,
+      "rot": 0,
+      "flip": false
+    }
+  ],
+  [
+    {
+      "floor": "Grass",
+      "object": null,
+      "rot": 0,
+      "flip": false
+    },
+    {
+      "floor": "Grass",
+      "object": null,
+      "rot": 0,
+      "flip": false
+    },
+    {
+      "floor": "Grass",
+      "object": null,
+      "rot": 0,
+      "flip": false
+    },
+    {
+      "floor": "Grass",
+      "object": null,
+      "rot": 0,
+      "flip": false
+    },
+    {
+      "floor": "Grass",
+      "object": "Hazard",
+      "rot": 0,
+      "flip": false
+    },
+    {
+      "floor": "Grass",
+      "object": null,
+      "rot": 0,
+      "flip": false
+    },
+    {
+      "floor": "Grass",
+      "object": "Wall",
+      "rot": 0,
+      "flip": false
+    },
+    {
+      "floor": "Dirt",
+      "object": null,
+      "rot": 0,
+      "flip": false
+    },
+    {
+      "floor": "Dirt",
+      "object": "Player",
+      "rot": 0,
+      "flip": false
+    },
+    {
+      "floor": "Dirt",
+      "object": null,
+      "rot": 0,
+      "flip": false
+    },
+    {
+      "floor": "Grass",
+      "object": "Wall",
+      "rot": 180,
+      "flip": false
+    },
+    {
+      "floor": "Grass",
+      "object": null,
+      "rot": 0,
+      "flip": false
+    },
+    {
+      "floor": "Grass",
+      "object": null,
+      "rot": 0,
+      "flip": false
+    },
+    {
+      "floor": "Grass",
+      "object": null,
+      "rot": 0,
+      "flip": false
+    },
+    {
+      "floor": "Grass",
+      "object": null,
+      "rot": 0,
+      "flip": false
+    }
+  ],
+  [
+    {
+      "floor": "Grass",
+      "object": null,
+      "rot": 0,
+      "flip": false
+    },
+    {
+      "floor": "Grass",
+      "object": null,
+      "rot": 0,
+      "flip": false
+    },
+    {
+      "floor": "Grass",
+      "object": "Rock",
+      "rot": 0,
+      "flip": false
+    },
+    {
+      "floor": "Grass",
+      "object": null,
+      "rot": 0,
+      "flip": false
+    },
+    {
+      "floor": "Grass",
+      "object": null,
+      "rot": 0,
+      "flip": false
+    },
+    {
+      "floor": "Grass",
+      "object": null,
+      "rot": 0,
+      "flip": false
+    },
+    {
+      "floor": "Grass",
+      "object": "Wall",
+      "rot": 0,
+      "flip": false
+    },
+    {
+      "floor": "Grass",
+      "object": "FrontWall",
+      "rot": 0,
+      "flip": false
+    },
+    {
+      "floor": "Grass",
+      "object": "FrontWall",
+      "rot": 0,
+      "flip": false
+    },
+    {
+      "floor": "Grass",
+      "object": "FrontWall",
+      "rot": 0,
+      "flip": false
+    },
+    {
+      "floor": "Grass",
+      "object": "Wall",
+      "rot": 180,
+      "flip": false
+    },
+    {
+      "floor": "Grass",
+      "object": "Hazard",
+      "rot": 0,
+      "flip": false
+    },
+    {
+      "floor": "Grass",
+      "object": null,
+      "rot": 0,
+      "flip": false
+    },
+    {
+      "floor": "Grass",
+      "object": "Rock",
+      "rot": 0,
+      "flip": false
+    },
+    {
+      "floor": "Grass",
+      "object": null,
+      "rot": 0,
+      "flip": false
+    }
+  ],
+  [
+    {
+      "floor": "Grass",
+      "object": null,
+      "rot": 0,
+      "flip": false
+    },
+    {
+      "floor": "Grass",
+      "object": null,
+      "rot": 0,
+      "flip": false
+    },
+    {
+      "floor": "Grass",
+      "object": null,
+      "rot": 0,
+      "flip": false
+    },
+    {
+      "floor": "Grass",
+      "object": null,
+      "rot": 0,
+      "flip": false
+    },
+    {
+      "floor": "Grass",
+      "object": null,
+      "rot": 0,
+      "flip": false
+    },
+    {
+      "floor": "Grass",
+      "object": null,
+      "rot": 0,
+      "flip": false
+    },
+    {
+      "floor": "Grass",
+      "object": null,
+      "rot": 0,
+      "flip": false
+    },
+    {
+      "floor": "Grass",
+      "object": null,
+      "rot": 0,
+      "flip": false
+    },
+    {
+      "floor": "Grass",
+      "object": null,
+      "rot": 0,
+      "flip": false
+    },
+    {
+      "floor": "Grass",
+      "object": null,
+      "rot": 0,
+      "flip": false
+    },
+    {
+      "floor": "Grass",
+      "object": null,
+      "rot": 0,
+      "flip": false
+    },
+    {
+      "floor": "Grass",
+      "object": null,
+      "rot": 0,
+      "flip": false
+    },
+    {
+      "floor": "Grass",
+      "object": null,
+      "rot": 0,
+      "flip": false
+    },
+    {
+      "floor": "Grass",
+      "object": null,
+      "rot": 0,
+      "flip": false
+    },
+    {
+      "floor": "Grass",
+      "object": null,
+      "rot": 0,
+      "flip": false
+    }
+  ],
+  [
+    {
+      "floor": "Grass",
+      "object": "Hazard",
+      "rot": 0,
+      "flip": false
+    },
+    {
+      "floor": "Grass",
+      "object": null,
+      "rot": 0,
+      "flip": false
+    },
+    {
+      "floor": "Grass",
+      "object": null,
+      "rot": 0,
+      "flip": false
+    },
+    {
+      "floor": "Grass",
+      "object": null,
+      "rot": 0,
+      "flip": false
+    },
+    {
+      "floor": "Grass",
+      "object": null,
+      "rot": 0,
+      "flip": false
+    },
+    {
+      "floor": "Grass",
+      "object": "Rock",
+      "rot": 0,
+      "flip": false
+    },
+    {
+      "floor": "Grass",
+      "object": null,
+      "rot": 0,
+      "flip": false
+    },
+    {
+      "floor": "Dirt",
+      "object": null,
+      "rot": 0,
+      "flip": false
+    },
+    {
+      "floor": "Dirt",
+      "object": null,
+      "rot": 0,
+      "flip": false
+    },
+    {
+      "floor": "Dirt",
+      "object": null,
+      "rot": 0,
+      "flip": false
+    },
+    {
+      "floor": "Grass",
+      "object": null,
+      "rot": 0,
+      "flip": false
+    },
+    {
+      "floor": "Grass",
+      "object": null,
+      "rot": 0,
+      "flip": false
+    },
+    {
+      "floor": "Grass",
+      "object": null,
+      "rot": 0,
+      "flip": false
+    },
+    {
+      "floor": "Grass",
+      "object": null,
+      "rot": 0,
+      "flip": false
+    },
+    {
+      "floor": "Grass",
+      "object": null,
+      "rot": 0,
+      "flip": false
+    }
+  ],
+  [
+    {
+      "floor": "Grass",
+      "object": null,
+      "rot": 0,
+      "flip": false
+    },
+    {
+      "floor": "Grass",
+      "object": "Wall",
+      "rot": 0,
+      "flip": false
+    },
+    {
+      "floor": "Grass",
+      "object": "FrontWall",
+      "rot": 0,
+      "flip": false
+    },
+    {
+      "floor": "Grass",
+      "object": "FrontWall",
+      "rot": 0,
+      "flip": false
+    },
+    {
+      "floor": "Grass",
+      "object": null,
+      "rot": 0,
+      "flip": false
+    },
+    {
+      "floor": "Grass",
+      "object": "Hazard",
+      "rot": 0,
+      "flip": false
+    },
+    {
+      "floor": "Grass",
+      "object": null,
+      "rot": 0,
+      "flip": false
+    },
+    {
+      "floor": "Dirt",
+      "object": null,
+      "rot": 0,
+      "flip": false
+    },
+    {
+      "floor": "Grass",
+      "object": "Rock",
+      "rot": 0,
+      "flip": false
+    },
+    {
+      "floor": "Dirt",
+      "object": null,
+      "rot": 0,
+      "flip": false
+    },
+    {
+      "floor": "Grass",
+      "object": null,
+      "rot": 0,
+      "flip": false
+    },
+    {
+      "floor": "Grass",
+      "object": "Wall",
+      "rot": 0,
+      "flip": false
+    },
+    {
+      "floor": "Grass",
+      "object": "FrontWall",
+      "rot": 180,
+      "flip": false
+    },
+    {
+      "floor": "Grass",
+      "object": "FrontWall",
+      "rot": 180,
+      "flip": false
+    },
+    {
+      "floor": "Grass",
+      "object": null,
+      "rot": 0,
+      "flip": false
+    }
+  ],
+  [
+    {
+      "floor": "Grass",
+      "object": null,
+      "rot": 0,
+      "flip": false
+    },
+    {
+      "floor": "Grass",
+      "object": "Wall",
+      "rot": 0,
+      "flip": false
+    },
+    {
+      "floor": "Grass",
+      "object": null,
+      "rot": 0,
+      "flip": false
+    },
+    {
+      "floor": "Grass",
+      "object": null,
+      "rot": 0,
+      "flip": false
+    },
+    {
+      "floor": "Grass",
+      "object": null,
+      "rot": 0,
+      "flip": false
+    },
+    {
+      "floor": "Grass",
+      "object": null,
+      "rot": 0,
+      "flip": false
+    },
+    {
+      "floor": "Grass",
+      "object": null,
+      "rot": 0,
+      "flip": false
+    },
+    {
+      "floor": "Dirt",
+      "object": null,
+      "rot": 0,
+      "flip": false
+    },
+    {
+      "floor": "Dirt",
+      "object": null,
+      "rot": 0,
+      "flip": false
+    },
+    {
+      "floor": "Dirt",
+      "object": null,
+      "rot": 0,
+      "flip": false
+    },
+    {
+      "floor": "Grass",
+      "object": null,
+      "rot": 0,
+      "flip": false
+    },
+    {
+      "floor": "Grass",
+      "object": "Wall",
+      "rot": 0,
+      "flip": false
+    },
+    {
+      "floor": "Grass",
+      "object": null,
+      "rot": 0,
+      "flip": false
+    },
+    {
+      "floor": "Grass",
+      "object": null,
+      "rot": 0,
+      "flip": false
+    },
+    {
+      "floor": "Grass",
+      "object": null,
+      "rot": 0,
+      "flip": false
+    }
+  ],
+  [
+    {
+      "floor": "Grass",
+      "object": null,
+      "rot": 0,
+      "flip": false
+    },
+    {
+      "floor": "Grass",
+      "object": null,
+      "rot": 0,
+      "flip": false
+    },
+    {
+      "floor": "Grass",
+      "object": null,
+      "rot": 0,
+      "flip": false
+    },
+    {
+      "floor": "Grass",
+      "object": null,
+      "rot": 0,
+      "flip": false
+    },
+    {
+      "floor": "Grass",
+      "object": "Wall",
+      "rot": 180,
+      "flip": false
+    },
+    {
+      "floor": "Grass",
+      "object": null,
+      "rot": 0,
+      "flip": false
+    },
+    {
+      "floor": "Grass",
+      "object": "Rock",
+      "rot": 0,
+      "flip": false
+    },
+    {
+      "floor": "Dirt",
+      "object": null,
+      "rot": 0,
+      "flip": false
+    },
+    {
+      "floor": "Dirt",
+      "object": null,
+      "rot": 0,
+      "flip": false
+    },
+    {
+      "floor": "Grass",
+      "object": "Hazard",
+      "rot": 0,
+      "flip": false
+    },
+    {
+      "floor": "Grass",
+      "object": null,
+      "rot": 0,
+      "flip": false
+    },
+    {
+      "floor": "Grass",
+      "object": "Wall",
+      "rot": 0,
+      "flip": false
+    },
+    {
+      "floor": "Grass",
+      "object": null,
+      "rot": 0,
+      "flip": false
+    },
+    {
+      "floor": "Grass",
+      "object": null,
+      "rot": 0,
+      "flip": false
+    },
+    {
+      "floor": "Grass",
+      "object": "Rock",
+      "rot": 0,
+      "flip": false
+    }
+  ],
+  [
+    {
+      "floor": "Grass",
+      "object": null,
+      "rot": 0,
+      "flip": false
+    },
+    {
+      "floor": "Grass",
+      "object": null,
+      "rot": 0,
+      "flip": false
+    },
+    {
+      "floor": "Grass",
+      "object": "FrontWall",
+      "rot": 0,
+      "flip": false
+    },
+    {
+      "floor": "Grass",
+      "object": "FrontWall",
+      "rot": 0,
+      "flip": false
+    },
+    {
+      "floor": "Grass",
+      "object": "Wall",
+      "rot": 180,
+      "flip": false
+    },
+    {
+      "floor": "Grass",
+      "object": null,
+      "rot": 0,
+      "flip": false
+    },
+    {
+      "floor": "Dirt",
+      "object": null,
+      "rot": 0,
+      "flip": false
+    },
+    {
+      "floor": "Dirt",
+      "object": null,
+      "rot": 0,
+      "flip": false
+    },
+    {
+      "floor": "Dirt",
+      "object": null,
+      "rot": 0,
+      "flip": false
+    },
+    {
+      "floor": "Grass",
+      "object": "FrontWall",
+      "rot": 0,
+      "flip": false
+    },
+    {
+      "floor": "Grass",
+      "object": "FrontWall",
+      "rot": 0,
+      "flip": false
+    },
+    {
+      "floor": "Grass",
+      "object": "FrontWall",
+      "rot": 0,
+      "flip": false
+    },
+    {
+      "floor": "Grass",
+      "object": null,
+      "rot": 0,
+      "flip": false
+    },
+    {
+      "floor": "Grass",
+      "object": null,
+      "rot": 0,
+      "flip": false
+    },
+    {
+      "floor": "Grass",
+      "object": null,
+      "rot": 0,
+      "flip": false
+    }
+  ],
+  [
+    {
+      "floor": "Grass",
+      "object": "Rock",
+      "rot": 0,
+      "flip": false
+    },
+    {
+      "floor": "Grass",
+      "object": null,
+      "rot": 0,
+      "flip": false
+    },
+    {
+      "floor": "Grass",
+      "object": null,
+      "rot": 0,
+      "flip": false
+    },
+    {
+      "floor": "Grass",
+      "object": null,
+      "rot": 0,
+      "flip": false
+    },
+    {
+      "floor": "Grass",
+      "object": null,
+      "rot": 0,
+      "flip": false
+    },
+    {
+      "floor": "Grass",
+      "object": null,
+      "rot": 0,
+      "flip": false
+    },
+    {
+      "floor": "Dirt",
+      "object": null,
+      "rot": 0,
+      "flip": false
+    },
+    {
+      "floor": "Dirt",
+      "object": null,
+      "rot": 0,
+      "flip": false
+    },
+    {
+      "floor": "Dirt",
+      "object": null,
+      "rot": 0,
+      "flip": false
+    },
+    {
+      "floor": "Grass",
+      "object": null,
+      "rot": 0,
+      "flip": false
+    },
+    {
+      "floor": "Grass",
+      "object": null,
+      "rot": 0,
+      "flip": false
+    },
+    {
+      "floor": "Grass",
+      "object": null,
+      "rot": 0,
+      "flip": false
+    },
+    {
+      "floor": "Grass",
+      "object": null,
+      "rot": 0,
+      "flip": false
+    },
+    {
+      "floor": "Grass",
+      "object": null,
+      "rot": 0,
+      "flip": false
+    },
+    {
+      "floor": "Grass",
+      "object": null,
+      "rot": 0,
+      "flip": false
+    }
+  ],
+  [
+    {
+      "floor": "Grass",
+      "object": null,
+      "rot": 0,
+      "flip": false
+    },
+    {
+      "floor": "Grass",
+      "object": null,
+      "rot": 0,
+      "flip": false
+    },
+    {
+      "floor": "Grass",
+      "object": null,
+      "rot": 0,
+      "flip": false
+    },
+    {
+      "floor": "Grass",
+      "object": null,
+      "rot": 0,
+      "flip": false
+    },
+    {
+      "floor": "Grass",
+      "object": "Hazard",
+      "rot": 0,
+      "flip": false
+    },
+    {
+      "floor": "Grass",
+      "object": null,
+      "rot": 0,
+      "flip": false
+    },
+    {
+      "floor": "Dirt",
+      "object": null,
+      "rot": 0,
+      "flip": false
+    },
+    {
+      "floor": "Dirt",
+      "object": null,
+      "rot": 0,
+      "flip": false
+    },
+    {
+      "floor": "Dirt",
+      "object": null,
+      "rot": 0,
+      "flip": false
+    },
+    {
+      "floor": "Grass",
+      "object": "Hazard",
+      "rot": 0,
+      "flip": false
+    },
+    {
+      "floor": "Grass",
+      "object": null,
+      "rot": 0,
+      "flip": false
+    },
+    {
+      "floor": "Grass",
+      "object": null,
+      "rot": 0,
+      "flip": false
+    },
+    {
+      "floor": "Grass",
+      "object": null,
+      "rot": 0,
+      "flip": false
+    },
+    {
+      "floor": "Grass",
+      "object": "Rock",
+      "rot": 0,
+      "flip": false
+    },
+    {
+      "floor": "Grass",
+      "object": null,
+      "rot": 0,
+      "flip": false
+    }
+  ],
+  [
+    {
+      "floor": "Grass",
+      "object": "Wall",
+      "rot": 0,
+      "flip": false
+    },
+    {
+      "floor": "Grass",
+      "object": "FrontWall",
+      "rot": 180,
+      "flip": false
+    },
+    {
+      "floor": "Grass",
+      "object": "FrontWall",
+      "rot": 180,
+      "flip": false
+    },
+    {
+      "floor": "Grass",
+      "object": "FrontWall",
+      "rot": 180,
+      "flip": false
+    },
+    {
+      "floor": "Grass",
+      "object": "Wall",
+      "rot": 180,
+      "flip": false
+    },
+    {
+      "floor": "Grass",
+      "object": null,
+      "rot": 0,
+      "flip": false
+    },
+    {
+      "floor": "Dirt",
+      "object": null,
+      "rot": 0,
+      "flip": false
+    },
+    {
+      "floor": "Grass",
+      "object": "Rock",
+      "rot": 0,
+      "flip": false
+    },
+    {
+      "floor": "Dirt",
+      "object": null,
+      "rot": 0,
+      "flip": false
+    },
+    {
+      "floor": "Grass",
+      "object": null,
+      "rot": 0,
+      "flip": false
+    },
+    {
+      "floor": "Grass",
+      "object": null,
+      "rot": 0,
+      "flip": false
+    },
+    {
+      "floor": "Grass",
+      "object": null,
+      "rot": 0,
+      "flip": false
+    },
+    {
+      "floor": "Grass",
+      "object": null,
+      "rot": 0,
+      "flip": false
+    },
+    {
+      "floor": "Grass",
+      "object": null,
+      "rot": 0,
+      "flip": false
+    },
+    {
+      "floor": "Grass",
+      "object": null,
+      "rot": 0,
+      "flip": false
+    }
+  ],
+  [
+    {
+      "floor": "Grass",
+      "object": "Wall",
+      "rot": 0,
+      "flip": false
+    },
+    {
+      "floor": "Grass",
+      "object": null,
+      "rot": 0,
+      "flip": false
+    },
+    {
+      "floor": "Grass",
+      "object": "AI",
+      "rot": 0,
+      "flip": false
+    },
+    {
+      "floor": "Grass",
+      "object": null,
+      "rot": 0,
+      "flip": false
+    },
+    {
+      "floor": "Grass",
+      "object": "Wall",
+      "rot": 180,
+      "flip": false
+    },
+    {
+      "floor": "Grass",
+      "object": null,
+      "rot": 0,
+      "flip": false
+    },
+    {
+      "floor": "Dirt",
+      "object": null,
+      "rot": 0,
+      "flip": false
+    },
+    {
+      "floor": "Dirt",
+      "object": null,
+      "rot": 0,
+      "flip": false
+    },
+    {
+      "floor": "Dirt",
+      "object": null,
+      "rot": 0,
+      "flip": false
+    },
+    {
+      "floor": "Grass",
+      "object": null,
+      "rot": 0,
+      "flip": false
+    },
+    {
+      "floor": "Grass",
+      "object": "Wall",
+      "rot": 0,
+      "flip": false
+    },
+    {
+      "floor": "Grass",
+      "object": "FrontWall",
+      "rot": 0,
+      "flip": false
+    },
+    {
+      "floor": "Grass",
+      "object": "FrontWall",
+      "rot": 0,
+      "flip": false
+    },
+    {
+      "floor": "Grass",
+      "object": "Wall",
+      "rot": 180,
+      "flip": false
+    },
+    {
+      "floor": "Grass",
+      "object": null,
+      "rot": 0,
+      "flip": false
+    }
+  ],
+  [
+    {
+      "floor": "Grass",
+      "object": null,
+      "rot": 0,
+      "flip": false
+    },
+    {
+      "floor": "Dirt",
+      "object": null,
+      "rot": 0,
+      "flip": false
+    },
+    {
+      "floor": "Dirt",
+      "object": null,
+      "rot": 0,
+      "flip": false
+    },
+    {
+      "floor": "Dirt",
+      "object": null,
+      "rot": 0,
+      "flip": false
+    },
+    {
+      "floor": "Dirt",
+      "object": null,
+      "rot": 0,
+      "flip": false
+    },
+    {
+      "floor": "Dirt",
+      "object": null,
+      "rot": 0,
+      "flip": false
+    },
+    {
+      "floor": "Dirt",
+      "object": null,
+      "rot": 0,
+      "flip": false
+    },
+    {
+      "floor": "Dirt",
+      "object": null,
+      "rot": 0,
+      "flip": false
+    },
+    {
+      "floor": "Dirt",
+      "object": null,
+      "rot": 0,
+      "flip": false
+    },
+    {
+      "floor": "Grass",
+      "object": null,
+      "rot": 0,
+      "flip": false
+    },
+    {
+      "floor": "Grass",
+      "object": "Wall",
+      "rot": 0,
+      "flip": false
+    },
+    {
+      "floor": "Grass",
+      "object": "Hazard",
+      "rot": 0,
+      "flip": false
+    },
+    {
+      "floor": "Grass",
+      "object": null,
+      "rot": 0,
+      "flip": false
+    },
+    {
+      "floor": "Grass",
+      "object": "Wall",
+      "rot": 180,
+      "flip": false
+    },
+    {
+      "floor": "Grass",
+      "object": null,
+      "rot": 0,
+      "flip": false
+    }
+  ],
+  [
+    {
+      "floor": "Grass",
+      "object": null,
+      "rot": 0,
+      "flip": false
+    },
+    {
+      "floor": "Grass",
+      "object": "Rock",
+      "rot": 0,
+      "flip": false
+    },
+    {
+      "floor": "Grass",
+      "object": "Hazard",
+      "rot": 0,
+      "flip": false
+    },
+    {
+      "floor": "Grass",
+      "object": "Rock",
+      "rot": 0,
+      "flip": false
+    },
+    {
+      "floor": "Grass",
+      "object": null,
+      "rot": 0,
+      "flip": false
+    },
+    {
+      "floor": "Grass",
+      "object": "Hazard",
+      "rot": 0,
+      "flip": false
+    },
+    {
+      "floor": "Grass",
+      "object": null,
+      "rot": 0,
+      "flip": false
+    },
+    {
+      "floor": "Grass",
+      "object": null,
+      "rot": 0,
+      "flip": false
+    },
+    {
+      "floor": "Grass",
+      "object": null,
+      "rot": 0,
+      "flip": false
+    },
+    {
+      "floor": "Grass",
+      "object": null,
+      "rot": 0,
+      "flip": false
+    },
+    {
+      "floor": "Grass",
+      "object": null,
+      "rot": 0,
+      "flip": false
+    },
+    {
+      "floor": "Grass",
+      "object": null,
+      "rot": 0,
+      "flip": false
+    },
+    {
+      "floor": "Grass",
+      "object": null,
+      "rot": 0,
+      "flip": false
+    },
+    {
+      "floor": "Grass",
+      "object": null,
+      "rot": 0,
+      "flip": false
+    },
+    {
+      "floor": "Grass",
+      "object": null,
+      "rot": 0,
+      "flip": false
+    }
+  ]
+]

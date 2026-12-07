@@ -1,0 +1,2 @@
+# Community edition; provides the existing `import pygame` API.
+pygame-ce>=2.5,<3
