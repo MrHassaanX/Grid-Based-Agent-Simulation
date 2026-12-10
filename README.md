@@ -330,4 +330,11 @@ license separately if you want to grant reuse rights.
 <sub>Built with Python, Pygame, and a little curiosity.</sub>
 
 </div>
-"# Grid-Based-Agent-Simulation" 
+"# Grid-Based-Agent-Simulation"
+
+## Project team
+
+- Mohammad Hassan
+- Mohammad Muneeb
+- Mohammad Umair Z
+- Mohammad Zaid Khan
