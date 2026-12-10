@@ -337,4 +337,4 @@ license separately if you want to grant reuse rights.
 - Mohammad Hassan
 - Mohammad Muneeb
 - Mohammad Umair Z
-- Mohammad Zaid Khan
+- Mohammed Zayid Khan
