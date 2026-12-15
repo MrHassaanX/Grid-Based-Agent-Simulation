@@ -43,8 +43,8 @@ Activate the environment:
 
 | Terminal | Command |
 |---|---|
-| Windows PowerShell | `.\.venv\Scripts\Activate.ps1` |
 | Windows Command Prompt | `.venv\Scripts\activate.bat` |
+| Windows PowerShell | `.\.venv\Scripts\Activate.ps1` |
 | macOS / Linux | `source .venv/bin/activate` |
 
 ```bash
